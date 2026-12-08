@@ -18,7 +18,7 @@ gem "puma", ">= 5.0"
 gem "tzinfo-data", platforms: %i[windows jruby]
 
 # Redis backs Rails.cache, Action Cable and Sidekiq (Active Job)
-gem "redis", "~> 6.0"
+gem "redis", "~> 6.1"
 gem "sidekiq", "~> 8.1"
 gem "sidekiq-cron", "~> 2.4"
 gem "sidekiq-status", "~> 4.0"
@@ -30,7 +30,7 @@ gem "bootsnap", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 # image_processing 2.x no longer installs a processor; Active Storage uses libvips by default.
 # require: false so Rails still boots without libvips (Active Storage loads it on first variant).
 gem "ruby-vips", "~> 2.3", require: false
@@ -59,7 +59,7 @@ group :development, :test do
   # Testing: RSpec, factories and fake data
   gem "factory_bot_rails"
   gem "faker"
-  gem "rspec-rails", "~> 8.0"
+  gem "rspec-rails", "~> 8.1"
 end
 
 group :test do
